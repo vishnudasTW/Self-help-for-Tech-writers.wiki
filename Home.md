@@ -1,4 +1,5 @@
 
+To remain committed to diversity, equity, and inclusion and to change – for the better, it is recommended to use **Inclusive language**, the words that are highly suggested to use with customers, partners, employees, and communities.
 
 The goal is to identify, review, and replace non-inclusive terminology.
 
