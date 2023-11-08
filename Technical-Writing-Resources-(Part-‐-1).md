@@ -134,21 +134,6 @@
 
 ***
 
-+ Tech
-  - [Software Engineering Daily](https://softwareengineeringdaily.com/category/all-episodes/exclusive-content/Podcast/)
-
-    The World Through the Lens of Software
-
-  - [Kubernetes Podcast from Google](https://kubernetespodcast.com/)
-
-    A weekly news and interview show with insight from the Kubernetes community
-
-  - [The a16z Podcast](https://a16z.com/a16z-podcast/) ([simplecast](https://a16z.simplecast.com/))
-
-    Tech and culture trends, news, and the future – especially as "software eats the world"
-
-***
-
 ### 📰 Journals
 
 - [STC Technical Communication](https://www.stc.org/techcomm/)
