@@ -1,5 +1,6 @@
 This section provides basic DITA elements and short description.
 
+![image](https://github.com/vishnudasTW/Self-help-for-Tech-writers/assets/92569350/43ebd89e-53a7-43b5-82b6-19248f24646c)
 
 | DITA element |Description  |
 |--|--|
